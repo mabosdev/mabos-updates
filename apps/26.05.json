@@ -1,7 +1,7 @@
 {
   "format": 1,
   "branch": "26.05",
-  "serial": 3,
+  "serial": 4,
   "apps": {
     "helium": {
       "versions": [
@@ -84,6 +84,14 @@
     "claude-code": {
       "versions": [
         {
+          "version": "2.1.332",
+          "source": "nixpkgs",
+          "attr": "claude-code",
+          "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+          "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+          "date": "2026-11-28"
+        },
+        {
           "version": "2.1.329",
           "source": "nixpkgs",
           "attr": "claude-code",
@@ -110,6 +118,14 @@
     "firefox": {
       "versions": [
         {
+          "version": "161.0",
+          "source": "nixpkgs",
+          "attr": "firefox",
+          "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+          "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+          "date": "2026-11-28"
+        },
+        {
           "version": "160.0.1",
           "source": "nixpkgs",
           "attr": "firefox",
@@ -122,6 +138,14 @@
     },
     "librewolf": {
       "versions": [
+        {
+          "version": "161.0-1",
+          "source": "nixpkgs",
+          "attr": "librewolf",
+          "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+          "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+          "date": "2026-11-28"
+        },
         {
           "version": "160.0.1-1",
           "source": "nixpkgs",
@@ -136,6 +160,14 @@
     "chromium": {
       "versions": [
         {
+          "version": "158.0.8127.88",
+          "source": "nixpkgs",
+          "attr": "chromium",
+          "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+          "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+          "date": "2026-11-28"
+        },
+        {
           "version": "158.0.8127.36",
           "source": "nixpkgs",
           "attr": "chromium",
@@ -149,6 +181,14 @@
     "google-chrome": {
       "versions": [
         {
+          "version": "158.0.8127.88",
+          "source": "nixpkgs",
+          "attr": "google-chrome",
+          "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+          "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+          "date": "2026-11-28"
+        },
+        {
           "version": "158.0.8127.36",
           "source": "nixpkgs",
           "attr": "google-chrome",
@@ -160,5 +200,5 @@
       "name": "Google Chrome"
     }
   },
-  "updated": "2026-11-27"
+  "updated": "2026-11-28"
 }
