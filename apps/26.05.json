@@ -1,7 +1,7 @@
 {
   "format": 1,
   "branch": "26.05",
-  "serial": 4,
+  "serial": 5,
   "apps": {
     "helium": {
       "versions": [
@@ -35,9 +35,9 @@
           "version": "7.6.0",
           "source": "mabos-packages",
           "attr": "freshgram",
-          "rev": "d08906e0a801c9a652895539235c5f3bc936d3fb",
-          "narHash": "sha256-A2wtUt0E7gimw7qyr/PWiEMfOCjQrm62HNdb5QmGeOM=",
-          "date": "2026-11-27"
+          "rev": "988c7c9113e5c845542d71c0da5d61ea186f67c6",
+          "narHash": "sha256-hfPP0mFdXqxK4wIid/H5DOlhnK0GNdcyrZmEZ1XnbEU=",
+          "date": "2026-11-29"
         }
       ],
       "name": "freshGram"
@@ -200,5 +200,5 @@
       "name": "Google Chrome"
     }
   },
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
 }
