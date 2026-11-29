@@ -77,6 +77,11 @@ def unfree(rev, narhash, attr):
     return run("nix", "eval", "--raw", "--expr", expr) == "yes"
 
 
+def out_path(rev, attr):
+    """What a mabos-packages revision builds for a program (only evaluated, nothing is built)."""
+    return run("nix", "eval", "--raw", f"github:mabasterYT/mabos-packages/{rev}#packages.{SYSTEM}.{attr}.outPath")
+
+
 def mabos_packages_built():
     """The newest commit of mabos-packages its workflow built into the cache (a built-<sha> mark)."""
     names = run("gh", "release", "view", "cache", "-R", "mabasterYT/mabos-packages",
@@ -124,11 +129,22 @@ def main():
             continue
         newest = entry["versions"][0] if entry["versions"] else None
         if newest and newest["version"] == version:
-            continue
+            # The same version built differently (MabOS fixed its recipe: a library it lacked, say):
+            # the entry moves to the new build, which machines that update then get
+            if info["source"] == "nixpkgs" or newest["rev"] == rev:
+                continue
+            try:
+                if out_path(rev, info["attr"]) == out_path(newest["rev"], info["attr"]):
+                    continue
+            except RuntimeError as error:
+                print(f"{app}: skipped ({error})")
+                continue
+            changes.append(f"{info['name']} {version} (rebuilt)")
+        else:
+            changes.append(f"{info['name']} {version}")
         entry["versions"] = ([{"version": version, "source": info["source"], "attr": info["attr"],
                                "rev": rev, "narHash": narhash, "date": today}]
                              + [v for v in entry["versions"] if v["version"] != version])[:KEEP]
-        changes.append(f"{info['name']} {version}")
 
     if changes:
         data["serial"] += 1
