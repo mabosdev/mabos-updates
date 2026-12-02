@@ -1,7 +1,7 @@
 {
   "format": 1,
   "branch": "26.05",
-  "serial": 5,
+  "serial": 6,
   "apps": {
     "helium": {
       "versions": [
@@ -57,6 +57,14 @@
     },
     "discord": {
       "versions": [
+        {
+          "version": "1.0.171",
+          "source": "nixpkgs",
+          "attr": "discord",
+          "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+          "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+          "date": "2026-12-02"
+        },
         {
           "version": "1.0.168",
           "source": "nixpkgs",
@@ -200,5 +208,5 @@
       "name": "Google Chrome"
     }
   },
-  "updated": "2026-11-29"
+  "updated": "2026-12-02"
 }
