@@ -8,7 +8,7 @@ the program's list (older entries stay, for rolling back):
 - "nixpkgs" programs (plain nixpkgs packages): the newest nixos-unstable whose build of the
   program is in cache.nixos.org (unfree ones, which it never builds, as soon as the snapshot has
   them: they only repackage their makers' builds);
-- "mabos-packages" programs: the newest commit of mabasterYT/mabos-packages its workflow marked as
+- "mabos-packages" programs: the newest commit of mabosdev/mabos-packages its workflow marked as
   built into MabOS's cache (built for this branch's nixpkgs, as Millennium must be).
 
 Each entry: {version, source, attr, rev, narHash, date}; a machine takes the attribute from that
@@ -79,18 +79,18 @@ def unfree(rev, narhash, attr):
 
 def out_path(rev, attr):
     """What a mabos-packages revision builds for a program (only evaluated, nothing is built)."""
-    return run("nix", "eval", "--raw", f"github:mabasterYT/mabos-packages/{rev}#packages.{SYSTEM}.{attr}.outPath")
+    return run("nix", "eval", "--raw", f"github:mabosdev/mabos-packages/{rev}#packages.{SYSTEM}.{attr}.outPath")
 
 
 def mabos_packages_built():
     """The newest commit of mabos-packages its workflow built into the cache (a built-<sha> mark)."""
-    names = run("gh", "release", "view", "cache", "-R", "mabasterYT/mabos-packages",
+    names = run("gh", "release", "view", "cache", "-R", "mabosdev/mabos-packages",
                 "--json", "assets", "--jq", ".assets[].name").split()
     marks = [name[len("built-"):] for name in names if name.startswith("built-")]
     if not marks:
         return None
     rev = marks[0]
-    return rev, nar_hash(f"github:mabasterYT/mabos-packages/{rev}")
+    return rev, nar_hash(f"github:mabosdev/mabos-packages/{rev}")
 
 
 def main():
@@ -122,7 +122,7 @@ def main():
                 rev, narhash = built
                 # Not every package has `version` (Millennium's doesn't): then its name's
                 version = run("nix", "eval", "--raw",
-                              f"github:mabasterYT/mabos-packages/{rev}#packages.{SYSTEM}.{info['attr']}",
+                              f"github:mabosdev/mabos-packages/{rev}#packages.{SYSTEM}.{info['attr']}",
                               "--apply", "p: p.version or (builtins.parseDrvName p.name).version")
         except RuntimeError as error:
             print(f"{app}: skipped ({error})")

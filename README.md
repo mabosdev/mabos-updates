@@ -29,7 +29,7 @@ the newest first:
 
 - `source` `nixpkgs`: the attribute of nixpkgs at `rev` (a nixos-unstable commit whose build of it
   is in cache.nixos.org; unfree programs, which it never builds, repackage their makers' builds).
-- `source` `mabos-packages`: the package of [mabos-packages](https://github.com/mabasterYT/mabos-packages)
+- `source` `mabos-packages`: the package of [mabos-packages](https://github.com/mabosdev/mabos-packages)
   at `rev`, a commit built into MabOS's cache for that branch.
 - `rev` and `narHash` make each a fixed, checked download. The last 15 versions stay, so a machine
   can go back to any of them. `serial` grows with every change.
