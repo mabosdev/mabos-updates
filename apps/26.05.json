@@ -1,7 +1,7 @@
 {
   "format": 1,
   "branch": "26.05",
-  "serial": 6,
+  "serial": 7,
   "apps": {
     "helium": {
       "versions": [
@@ -206,7 +206,20 @@
         }
       ],
       "name": "Google Chrome"
+    },
+    "spotifast": {
+      "versions": [
+        {
+          "version": "0.17.3",
+          "source": "mabos-packages",
+          "attr": "spotifast",
+          "rev": "7978160ec6e40a666d33f6679acbc20ddf765a3f",
+          "narHash": "sha256-gfNRH8fD2Ml3aoT1F+R3UmJF2gz36+cBJdw2A86AO5M=",
+          "date": "2026-12-08"
+        }
+      ],
+      "name": "Spotifast"
     }
   },
-  "updated": "2026-12-02"
+  "updated": "2026-12-08"
 }
