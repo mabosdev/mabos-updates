@@ -5,7 +5,7 @@ never commands.
 
 ## MabOS's programs
 
-MabOS's own programs (Helium, Telegram, freshGram, Vesktop, Discord, Spotify, Claude Code,
+MabOS's own programs (Helium, Telegram, freshGram, Vesktop, Discord, Spotify, Spotifast, Claude Code,
 Millennium) float: each is updated on its own, apart from MabOS's releases, while MabOS's system
 components (niri, Quickshell, Strata, the terminals, the themes) come only with MabOS's releases.
 

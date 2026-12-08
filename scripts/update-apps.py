@@ -38,6 +38,7 @@ APPS = {
     "vesktop": {"name": "Vesktop", "source": "nixpkgs", "attr": "vesktop"},
     "discord": {"name": "Discord", "source": "nixpkgs", "attr": "discord"},
     "spotify": {"name": "Spotify", "source": "nixpkgs", "attr": "spotify"},
+    "spotifast": {"name": "Spotifast", "source": "mabos-packages", "attr": "spotifast"},
     "claude-code": {"name": "Claude Code", "source": "nixpkgs", "attr": "claude-code"},
     "millennium": {"name": "Millennium", "source": "mabos-packages", "attr": "millennium"},
 }
