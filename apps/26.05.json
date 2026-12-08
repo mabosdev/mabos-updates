@@ -1,7 +1,7 @@
 {
   "format": 1,
   "branch": "26.05",
-  "serial": 7,
+  "serial": 8,
   "apps": {
     "helium": {
       "versions": [
@@ -209,6 +209,14 @@
     },
     "spotifast": {
       "versions": [
+        {
+          "version": "0.18.0",
+          "source": "mabos-packages",
+          "attr": "spotifast",
+          "rev": "2e60de98bac0c054965d56784e5186bbd5b41ef6",
+          "narHash": "sha256-jh07b5An3di6YG3dUB3s2POFPMZ3URj1x7TJV7xoLrc=",
+          "date": "2026-12-08"
+        },
         {
           "version": "0.17.3",
           "source": "mabos-packages",
