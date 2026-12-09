@@ -1,7 +1,7 @@
 {
   "format": 1,
   "branch": "26.05",
-  "serial": 8,
+  "serial": 9,
   "apps": {
     "helium": {
       "versions": [
@@ -44,6 +44,14 @@
     },
     "vesktop": {
       "versions": [
+        {
+          "version": "1.7.2",
+          "source": "nixpkgs",
+          "attr": "vesktop",
+          "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+          "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
+          "date": "2026-12-09"
+        },
         {
           "version": "1.6.9",
           "source": "nixpkgs",
@@ -92,6 +100,14 @@
     "claude-code": {
       "versions": [
         {
+          "version": "2.1.336",
+          "source": "nixpkgs",
+          "attr": "claude-code",
+          "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+          "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
+          "date": "2026-12-09"
+        },
+        {
           "version": "2.1.332",
           "source": "nixpkgs",
           "attr": "claude-code",
@@ -126,6 +142,14 @@
     "firefox": {
       "versions": [
         {
+          "version": "161.0.1",
+          "source": "nixpkgs",
+          "attr": "firefox",
+          "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+          "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
+          "date": "2026-12-09"
+        },
+        {
           "version": "161.0",
           "source": "nixpkgs",
           "attr": "firefox",
@@ -146,6 +170,14 @@
     },
     "librewolf": {
       "versions": [
+        {
+          "version": "161.0.1-1",
+          "source": "nixpkgs",
+          "attr": "librewolf",
+          "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+          "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
+          "date": "2026-12-09"
+        },
         {
           "version": "161.0-1",
           "source": "nixpkgs",
@@ -168,6 +200,14 @@
     "chromium": {
       "versions": [
         {
+          "version": "158.0.8127.107",
+          "source": "nixpkgs",
+          "attr": "chromium",
+          "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+          "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
+          "date": "2026-12-09"
+        },
+        {
           "version": "158.0.8127.88",
           "source": "nixpkgs",
           "attr": "chromium",
@@ -188,6 +228,14 @@
     },
     "google-chrome": {
       "versions": [
+        {
+          "version": "158.0.8127.107",
+          "source": "nixpkgs",
+          "attr": "google-chrome",
+          "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+          "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
+          "date": "2026-12-09"
+        },
         {
           "version": "158.0.8127.88",
           "source": "nixpkgs",
@@ -229,5 +277,5 @@
       "name": "Spotifast"
     }
   },
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }
