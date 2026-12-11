@@ -78,6 +78,21 @@ def unfree(rev, narhash, attr):
     return run("nix", "eval", "--raw", "--expr", expr) == "yes"
 
 
+def recipe(rev, narhash, attr):
+    """The store path of the files of the folder holding a nixpkgs program's own recipe (where its
+    meta.position points, such as pkgs/by-name/di/discord), without its subfolders (Firefox's holds
+    the beta's and ESR's recipes, which change every week): equal for two revisions exactly when the
+    recipe itself is. Its dependencies move with almost every snapshot, so the outPath would re-pin every program
+    all the time; a changed recipe is a fix of the program itself (Discord 1.0.171 couldn't start
+    until nixpkgs followed its new updater, under the same version)."""
+    expr = (f'let src = builtins.fetchTree {{ type = "github"; owner = "NixOS"; repo = "nixpkgs"; '
+            f'rev = "{rev}"; narHash = "{narhash}"; }}; '
+            f'p = import src {{ system = "{SYSTEM}"; config.allowUnfree = true; }}; '
+            f'file = builtins.head (builtins.split ":" p.{attr}.meta.position); '
+            f'in "${{builtins.path {{ path = dirOf file; name = "recipe"; filter = _: type: type != "directory"; }}}}"')
+    return run("nix", "eval", "--raw", "--impure", "--expr", expr)
+
+
 def out_path(rev, attr):
     """What a mabos-packages revision builds for a program (only evaluated, nothing is built)."""
     return run("nix", "eval", "--raw", f"github:mabosdev/mabos-packages/{rev}#packages.{SYSTEM}.{attr}.outPath")
@@ -130,12 +145,16 @@ def main():
             continue
         newest = entry["versions"][0] if entry["versions"] else None
         if newest and newest["version"] == version:
-            # The same version built differently (MabOS fixed its recipe: a library it lacked, say):
+            # The same version built differently (its recipe fixed: in mabos-packages a library it
+            # lacked, say; in nixpkgs a change of the program's own recipe, not of its dependencies):
             # the entry moves to the new build, which machines that update then get
-            if info["source"] == "nixpkgs" or newest["rev"] == rev:
+            if newest["rev"] == rev:
                 continue
             try:
-                if out_path(rev, info["attr"]) == out_path(newest["rev"], info["attr"]):
+                if info["source"] == "nixpkgs":
+                    if recipe(rev, narhash, info["attr"]) == recipe(newest["rev"], newest["narHash"], info["attr"]):
+                        continue
+                elif out_path(rev, info["attr"]) == out_path(newest["rev"], info["attr"]):
                     continue
             except RuntimeError as error:
                 print(f"{app}: skipped ({error})")

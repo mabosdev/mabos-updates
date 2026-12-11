@@ -33,6 +33,10 @@ the newest first:
   at `rev`, a commit built into MabOS's cache for that branch.
 - `rev` and `narHash` make each a fixed, checked download. The last 15 versions stay, so a machine
   can go back to any of them. `serial` grows with every change.
+- The same version moves to a newer `rev` only when it was built differently on purpose: for
+  `mabos-packages` when its build changed, for `nixpkgs` when the program's own recipe (the files of the
+  folder its `meta.position` is in, without subfolders) changed, not merely its dependencies. Then the entry says so in the
+  commit ("rebuilt"), and machines get the fixed build with their next update.
 
 `.github/workflows/apps.yml` runs `scripts/update-apps.py` every six hours, by hand, and when
 mabos-packages finishes a build. On a machine, `mabos-system` reads this file: Settings › MabOS ›

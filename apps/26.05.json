@@ -1,7 +1,7 @@
 {
   "format": 1,
   "branch": "26.05",
-  "serial": 9,
+  "serial": 10,
   "apps": {
     "helium": {
       "versions": [
@@ -69,9 +69,9 @@
           "version": "1.0.171",
           "source": "nixpkgs",
           "attr": "discord",
-          "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-          "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
-          "date": "2026-12-02"
+          "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+          "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
+          "date": "2026-12-11"
         },
         {
           "version": "1.0.168",
@@ -277,5 +277,5 @@
       "name": "Spotifast"
     }
   },
-  "updated": "2026-12-09"
+  "updated": "2026-12-11"
 }
