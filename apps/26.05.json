@@ -1,7 +1,7 @@
 {
   "format": 1,
   "branch": "26.05",
-  "serial": 10,
+  "serial": 11,
   "apps": {
     "helium": {
       "versions": [
@@ -90,15 +90,23 @@
           "version": "1.2.95.453.g0eeebbed",
           "source": "nixpkgs",
           "attr": "spotify",
-          "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
-          "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
-          "date": "2026-11-27"
+          "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+          "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+          "date": "2026-12-11"
         }
       ],
       "name": "Spotify"
     },
     "claude-code": {
       "versions": [
+        {
+          "version": "2.1.337",
+          "source": "nixpkgs",
+          "attr": "claude-code",
+          "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+          "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+          "date": "2026-12-11"
+        },
         {
           "version": "2.1.336",
           "source": "nixpkgs",
@@ -142,6 +150,14 @@
     "firefox": {
       "versions": [
         {
+          "version": "162.0",
+          "source": "nixpkgs",
+          "attr": "firefox",
+          "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+          "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+          "date": "2026-12-11"
+        },
+        {
           "version": "161.0.1",
           "source": "nixpkgs",
           "attr": "firefox",
@@ -170,6 +186,14 @@
     },
     "librewolf": {
       "versions": [
+        {
+          "version": "162.0-1",
+          "source": "nixpkgs",
+          "attr": "librewolf",
+          "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+          "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+          "date": "2026-12-11"
+        },
         {
           "version": "161.0.1-1",
           "source": "nixpkgs",
@@ -200,6 +224,14 @@
     "chromium": {
       "versions": [
         {
+          "version": "159.0.8154.58",
+          "source": "nixpkgs",
+          "attr": "chromium",
+          "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+          "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+          "date": "2026-12-11"
+        },
+        {
           "version": "158.0.8127.107",
           "source": "nixpkgs",
           "attr": "chromium",
@@ -228,6 +260,14 @@
     },
     "google-chrome": {
       "versions": [
+        {
+          "version": "159.0.8154.58",
+          "source": "nixpkgs",
+          "attr": "google-chrome",
+          "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+          "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+          "date": "2026-12-11"
+        },
         {
           "version": "158.0.8127.107",
           "source": "nixpkgs",
