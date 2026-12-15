@@ -1,7 +1,7 @@
 {
   "format": 1,
   "branch": "26.05",
-  "serial": 11,
+  "serial": 12,
   "apps": {
     "helium": {
       "versions": [
@@ -18,6 +18,14 @@
     },
     "telegram": {
       "versions": [
+        {
+          "version": "7.5.3",
+          "source": "nixpkgs",
+          "attr": "telegram-desktop",
+          "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
+          "narHash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A=",
+          "date": "2026-12-15"
+        },
         {
           "version": "7.4.4",
           "source": "nixpkgs",
@@ -66,6 +74,14 @@
     "discord": {
       "versions": [
         {
+          "version": "1.0.173",
+          "source": "nixpkgs",
+          "attr": "discord",
+          "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
+          "narHash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A=",
+          "date": "2026-12-15"
+        },
+        {
           "version": "1.0.171",
           "source": "nixpkgs",
           "attr": "discord",
@@ -99,6 +115,14 @@
     },
     "claude-code": {
       "versions": [
+        {
+          "version": "2.1.345",
+          "source": "nixpkgs",
+          "attr": "claude-code",
+          "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
+          "narHash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A=",
+          "date": "2026-12-15"
+        },
         {
           "version": "2.1.337",
           "source": "nixpkgs",
@@ -227,9 +251,9 @@
           "version": "159.0.8154.58",
           "source": "nixpkgs",
           "attr": "chromium",
-          "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
-          "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
-          "date": "2026-12-11"
+          "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
+          "narHash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A=",
+          "date": "2026-12-15"
         },
         {
           "version": "158.0.8127.107",
@@ -317,5 +341,5 @@
       "name": "Spotifast"
     }
   },
-  "updated": "2026-12-11"
+  "updated": "2026-12-15"
 }
