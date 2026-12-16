@@ -1,7 +1,7 @@
 {
   "format": 1,
   "branch": "26.05",
-  "serial": 12,
+  "serial": 13,
   "apps": {
     "helium": {
       "versions": [
@@ -115,6 +115,14 @@
     },
     "claude-code": {
       "versions": [
+        {
+          "version": "2.1.346",
+          "source": "nixpkgs",
+          "attr": "claude-code",
+          "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
+          "narHash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM=",
+          "date": "2026-12-16"
+        },
         {
           "version": "2.1.345",
           "source": "nixpkgs",
@@ -341,5 +349,5 @@
       "name": "Spotifast"
     }
   },
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }
