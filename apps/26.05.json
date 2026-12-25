@@ -1,7 +1,7 @@
 {
   "format": 1,
   "branch": "26.05",
-  "serial": 14,
+  "serial": 15,
   "apps": {
     "helium": {
       "versions": [
@@ -116,6 +116,14 @@
     "claude-code": {
       "versions": [
         {
+          "version": "2.1.358",
+          "source": "nixpkgs",
+          "attr": "claude-code",
+          "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
+          "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
+          "date": "2026-12-25"
+        },
+        {
           "version": "2.1.347",
           "source": "nixpkgs",
           "attr": "claude-code",
@@ -189,6 +197,14 @@
     },
     "firefox": {
       "versions": [
+        {
+          "version": "162.0.2",
+          "source": "nixpkgs",
+          "attr": "firefox",
+          "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
+          "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
+          "date": "2026-12-25"
+        },
         {
           "version": "162.0.1",
           "source": "nixpkgs",
@@ -280,6 +296,14 @@
     "chromium": {
       "versions": [
         {
+          "version": "159.0.8154.112",
+          "source": "nixpkgs",
+          "attr": "chromium",
+          "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
+          "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
+          "date": "2026-12-25"
+        },
+        {
           "version": "159.0.8154.107",
           "source": "nixpkgs",
           "attr": "chromium",
@@ -324,6 +348,14 @@
     },
     "google-chrome": {
       "versions": [
+        {
+          "version": "159.0.8154.112",
+          "source": "nixpkgs",
+          "attr": "google-chrome",
+          "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
+          "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
+          "date": "2026-12-25"
+        },
         {
           "version": "159.0.8154.107",
           "source": "nixpkgs",
@@ -370,6 +402,14 @@
     "spotifast": {
       "versions": [
         {
+          "version": "0.19.0",
+          "source": "mabos-packages",
+          "attr": "spotifast",
+          "rev": "faf1aeb05ddcb655fd90c9ef4fb784c45e1a33cc",
+          "narHash": "sha256-/qON1rUwnnsyneUGzjqUljFW+j+5WJRQ9fDL+UO2cPI=",
+          "date": "2026-12-25"
+        },
+        {
           "version": "0.18.0",
           "source": "mabos-packages",
           "attr": "spotifast",
@@ -389,5 +429,5 @@
       "name": "Spotifast"
     }
   },
-  "updated": "2026-12-17"
+  "updated": "2026-12-25"
 }
