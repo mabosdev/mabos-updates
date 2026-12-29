@@ -1,7 +1,7 @@
 {
   "format": 1,
   "branch": "26.05",
-  "serial": 16,
+  "serial": 17,
   "apps": {
     "helium": {
       "versions": [
@@ -352,9 +352,9 @@
           "version": "159.0.8154.112",
           "source": "nixpkgs",
           "attr": "google-chrome",
-          "rev": "08188e72276848880a783b2a36619fe3766f3173",
-          "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
-          "date": "2026-12-27"
+          "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
+          "narHash": "sha256-5MIUMnEVzI7fB5zVYtp7fVQCyDzDlwexov826oEZs/E=",
+          "date": "2026-12-29"
         },
         {
           "version": "159.0.8154.107",
@@ -429,5 +429,5 @@
       "name": "Spotifast"
     }
   },
-  "updated": "2026-12-27"
+  "updated": "2026-12-29"
 }
