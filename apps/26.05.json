@@ -1,7 +1,7 @@
 {
   "format": 1,
   "branch": "26.05",
-  "serial": 17,
+  "serial": 18,
   "apps": {
     "helium": {
       "versions": [
@@ -53,6 +53,14 @@
     "vesktop": {
       "versions": [
         {
+          "version": "1.7.3",
+          "source": "nixpkgs",
+          "attr": "vesktop",
+          "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
+          "narHash": "sha256-cFFBlN1oB3vUYCTO5xXnLITRXejvLt/Nu7qx63hJFRs=",
+          "date": "2026-12-30"
+        },
+        {
           "version": "1.7.2",
           "source": "nixpkgs",
           "attr": "vesktop",
@@ -77,9 +85,9 @@
           "version": "1.0.173",
           "source": "nixpkgs",
           "attr": "discord",
-          "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
-          "narHash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A=",
-          "date": "2026-12-15"
+          "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
+          "narHash": "sha256-cFFBlN1oB3vUYCTO5xXnLITRXejvLt/Nu7qx63hJFRs=",
+          "date": "2026-12-30"
         },
         {
           "version": "1.0.171",
@@ -429,5 +437,5 @@
       "name": "Spotifast"
     }
   },
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }
